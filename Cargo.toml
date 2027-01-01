@@ -24,7 +24,7 @@ directories = "6.0.0"
 egui = { version = "0.36.1", features = ["mint"] }
 egui-wgpu = "0.36.1"
 egui-winit = "0.36.1"
-heifer = { version = "1.10", default-features = false, features = ["heic"], optional = true }
+heifer = { version = "1.12.1", default-features = false, features = ["heic"], optional = true }
 image = { version = "0.25.4", features = ["exr"] }
 imagepipe = "0.5.1"
 jpegxl-rs = { version = "0.11.0", default-features = false, features = ["image", "vendored"], optional = true }
@@ -48,7 +48,7 @@ wgpu = { version = "30.0.1", features = ["glsl", "wgsl", "metal", "dx12", "gles"
 winit = { version = "0.30.0", features = ["rwh_05"] }
 
 [dev-dependencies]
-heifer = { version = "1.10", default-features = false, features = ["encoder"] }
+heifer = { version = "1.12.1", default-features = false, features = ["encoder"] }
 
 [target.'cfg(windows)'.dependencies]
 winapi = { version = "0.3.9", features = ["wincon", "winuser"] }
